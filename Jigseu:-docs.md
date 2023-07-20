@@ -1,6 +1,7 @@
 Это документация Jigsaw: event utils
 
 Вам однозначно следует прочитать про БУМАЖКИ, это основа взаимодействия почти со всем в моде!
+
 [**Бумажки, как элемент ввода координат в блоки**](https://github.com/TemanSv1n/jigsEU/wiki/%D0%91%D1%83%D0%BC%D0%B0%D0%B6%D0%BA%D0%B8)
 
 [**Телепортатор**](https://github.com/TemanSv1n/jigsEU/wiki/%D0%A2%D0%B5%D0%BB%D0%B5%D0%BF%D0%BE%D1%80%D1%82%D0%B0%D1%82%D0%BE%D1%80)
